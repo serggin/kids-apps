@@ -1,0 +1,30 @@
+{
+  "name": "kids-apps",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "server": "tsc-watch --noClear --onsuccess \"node --trace-uncaught dist/server.js\"",
+    "build": "npm run tsc",
+    "tsc": "tsc -p tsconfig.json"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@types/cors": "^2.8.19",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "mysql2": "^3.15.1"
+  },
+  "devDependencies": {
+    "@faker-js/faker": "^9.9.0",
+    "@tsconfig/node20": "^20.1.6",
+    "@types/express": "^4.17.23",
+    "@types/node": "^24.6.2",
+    "tsc-watch": "^7.2.0",
+    "typescript": "^5.9.3"
+  }
+}
